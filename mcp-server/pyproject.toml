@@ -1,0 +1,19 @@
+[project]
+name = "learning-rag-mcp"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "langgraph>=0.2.0",
+    "langchain>=0.3.0",
+    "langchain-groq>=0.2.0",
+    "langchain-text-splitters>=0.3.0",
+    "fastmcp>=2.0.0",
+    "pydantic-settings>=2.6.0",
+    "sentence-transformers>=3.3.0",
+    "pgvector>=0.3.0",
+    "asyncpg>=0.30.0",
+    "pypdf>=5.1.0",
+    "numpy>=2.1.0",
+]
